@@ -1,0 +1,96 @@
+body{
+    background-image: url(94f99274-febe-4f6d-a541-da11841fa2b3.jpeg); 
+    margin: 0;
+    padding: 0;
+    font-family:sans-serif;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+    /* Primera pantalla */
+    #pantalla-inicial{
+      text-align: center;
+      background-color:rgba(255, 255, 255, 0.8) ;
+      padding: 100px;
+      box-shadow: 0 4px 10px rgba(114, 14, 128, 0.3);
+      background-image: url(subtle-prism.png);
+      background-size: cover;         /* Hace que la imagen cubra todo el fondo */
+      background-repeat: no-repeat;   /* Evita que se repita */
+      height: 100vh; 
+  
+  background-color: #99d1e9;
+}
+
+    #primero {
+      font-size: 60px;
+      font-family:'pacifico';
+      font-style:italic;
+      color:lab(49.35% 74.68 60.83);
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+    .st {
+      width: 390px;
+      background-position: center; 
+      margin: 20px 0 40px 0;
+      border-radius: 100px;
+      z-index: 2;
+      background-color: rgb(137, 205, 223);
+}
+
+    #ver {
+    background-color: #8e1299;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-size: 25px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+#miBoton {
+    background-color: #8e1299;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  font-size: 25px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+
+    /* Ocultar por defecto la cuenta regresiva y la pantalla final */
+    #cuenta, #pantalla-final {
+      display: none;
+      text-align: center;
+      background-color:rgba(255, 255, 255, 0.8) ;
+      padding: 100px;
+      box-shadow: 0 4px 10px rgba(114, 14, 128, 0.3);
+      background-image: url(colorful-stingrays.png);
+      
+      height: 100vh;
+    }
+
+    #cuenta {
+      font-size: 200px;
+      margin-top: 100px;
+      color: #4b0082;
+      font-family: sans-serif;
+    }
+
+    #pantalla-final h2 {
+      font-size: 40px;
+      color: #ff1493;
+      font-family:'pacifico';
+      font-style:italic;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    
+    }
+
+    #pantalla-final p {
+      font-size: 1.5em;
+      color: #333;
+    }

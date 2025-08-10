@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regalo de Stitch</title>
+  <link rel="stylesheet" href="vis.css">
+</head>
+<body>
+  <!-- Pantalla inicial -->
+  <div id="pantalla-inicial">
+    <h1 id="primero">Stitch quiere decirte algo!!!</h1>
+    <img class="st" src="Stitch GIF - Stitch - Descubre & Comparte GIFs.gif" alt="Stitch">
+    <br>
+    <button onclick="empezar()" id="ver">Escuchar ✨</button>
+  </div>
+
+  <!-- Cuenta regresiva -->
+  <div id="cuenta">3</div>
+
+  <!-- Pantalla final -->
+  <div id="pantalla-final">
+    <h2>🎉 ¡¡Feliz cumpleaños!! 🎉</h2>  <br>
+    <img class="st" src="Stitch & Angel _ Line Sticker.gif"  > <br>
+    <p> Que disfrute de este dia tan especial con tus seres queridos <br>
+      Espero que tu dia este lleno de sonrisas y momentos bien bonitos <br>
+     Eres una persona increíble, gracias por existir 💙</p> <br>
+    <button id="miBoton">Una pequeña sorpresa mas :D</button>
+
+<script>
+  document.getElementById("miBoton").addEventListener("click", function() {
+    window.location.href = "flower_w_heart.html"; 
+  });
+</script>
+  </div>
+  
+ <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <script>
+    // Lanza confeti cuando aparezca el mensaje final
+    function lanzarConfeti() {
+      confetti({
+        particleCount: 200,
+        spread: 160,
+        origin: { y: 0.6 }
+      });
+    }
+  </script>
+  <script src="cuenta.js"></script>
+</body>
+</html>
